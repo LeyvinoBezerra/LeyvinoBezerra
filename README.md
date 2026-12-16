@@ -34,7 +34,7 @@
 
 
 <img height="48" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHirfODNGWcNB4ho7YBQDGkVPRQZRyqSJcOG2qxxwvTg&s=10" alt="intelijeiidea"/> <img height="48" src="https://resources.jetbrains.com/storage/products/pycharm/img/meta/pycharm_logo_300x300.png" alt="PyCharm"/> <img height="48" src="https://img.icons8.com/color/452/spring-logo.png" alt="Spring Logo"/>
-<img height="48" src="https://e7.pngegg.com/pngimages/195/304/png-clipart-visual-studio-code-logo-thumbnail-tech-companies-thumbnail.png" alt="vscode"/> <img height="48" src="https://cdn.iconscout.com/icon/free/png-512/node-js-1174925.png" alt="NodeJS"/> <img height="48" src="https://i0.wp.com/dropsdejogos.uai.com.br/wp-content/uploads/sites/10/2023/09/unity-2-scaled.jpg?fit=960%2C540&ssl=1&resize=1280%2C720" alt="unity"/>
+<img height="48" src="https://e7.pngegg.com/pngimages/195/304/png-clipart-visual-studio-code-logo-thumbnail-tech-companies-thumbnail.png" alt="vscode"/> <img height="56" src="https://images.icon-icons.com/2415/PNG/512/react_original_wordmark_logo_icon_146375.png" alt="REACT"/><img height="48" src="https://cdn.iconscout.com/icon/free/png-512/node-js-1174925.png" alt="NodeJS"/> <img height="48" src="https://i0.wp.com/dropsdejogos.uai.com.br/wp-content/uploads/sites/10/2023/09/unity-2-scaled.jpg?fit=960%2C540&ssl=1&resize=1280%2C720" alt="unity"/>
 
 
 **DevOps**
